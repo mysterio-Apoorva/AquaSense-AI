@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaSense AI - Optical Fibre Water Quality Monitoring</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Background Effects -->
+    <div class="bg-elements">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+        <div class="fibre-lines"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-water cyan-text"></i> AquaSense <span class="cyan-text">AI</span>
+        </div>
+        <div class="nav-links">
+            <a href="#hero">Overview</a>
+            <a href="#tech">Technology</a>
+            <a href="#dashboard">Live Data</a>
+            <a href="#network">Sensors</a>
+            <a href="#cases">Use Cases</a>
+            <a href="#team">Team</a>
+        </div>
+        <button class="nav-btn">Access Platform</button>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero fade-in">
+            <div class="hero-content">
+                <div class="badge">AI HEALTH MONITORING SYSTEM</div>
+                <h1>AI-Powered Optical Fibre <br><span class="cyan-text">Water Quality Monitoring</span></h1>
+                <p>Real-time turbidity detection using the Beer-Lambert Law, IoT sensors, and predictive AI analytics
+                    for smart city infrastructure.</p>
+                <div class="hero-actions">
+                    <a href="#dashboard" class="btn primary-btn">Launch Live Simulation</a>
+                    <a href="#tech" class="btn secondary-btn"><i class="fa-solid fa-circle-info"></i> How it works</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="abstract-neural-net">
+                    <!-- Abstract glowing nodes and lines through CSS -->
+                    <div class="node n1"></div>
+                    <div class="node n2"></div>
+                    <div class="node n3"></div>
+                    <div class="node n4"></div>
+                    <div class="node n5"></div>
+                    <svg class="connections" width="100%" height="100%">
+                        <line x1="20%" y1="30%" x2="50%" y2="50%" stroke="var(--cyan)" stroke-width="2"
+                            class="pulse-line" />
+                        <line x1="80%" y1="20%" x2="50%" y2="50%" stroke="var(--cyan)" stroke-width="2"
+                            class="pulse-line delay-1" />
+                        <line x1="70%" y1="80%" x2="50%" y2="50%" stroke="var(--cyan)" stroke-width="2"
+                            class="pulse-line delay-2" />
+                        <line x1="30%" y1="70%" x2="50%" y2="50%" stroke="var(--cyan)" stroke-width="2"
+                            class="pulse-line delay-3" />
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technology Overview -->
+        <section id="tech" class="tech-section">
+            <div class="section-header">
+                <h2>Optical Fibre Sensing <span class="cyan-text">Framework</span></h2>
+                <p>Advanced light scattering technology detects microscopic particles instantly.</p>
+            </div>
+
+            <div class="step-diagram">
+                <div class="step">
+                    <div class="icon-box"><i class="fa-solid fa-lightbulb"></i></div>
+                    <h4>Light Source</h4>
+                    <p>Laser diode emission</p>
+                </div>
+                <div class="arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                <div class="step">
+                    <div class="icon-box glowing"><i class="fa-solid fa-wave-square"></i></div>
+                    <h4>Optical Fibre</h4>
+                    <p>Total internal reflection</p>
+                </div>
+                <div class="arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                <div class="step">
+                    <div class="icon-box"><i class="fa-solid fa-braille"></i></div>
+                    <h4>Particle Scattering</h4>
+                    <p>Turbidity interaction</p>
+                </div>
+                <div class="arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                <div class="step">
+                    <div class="icon-box"><i class="fa-solid fa-microchip"></i></div>
+                    <h4>Photodetector</h4>
+                    <p>Signal conversion</p>
+                </div>
+                <div class="arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                <div class="step">
+                    <div class="icon-box"><i class="fa-solid fa-chart-line"></i></div>
+                    <h4>Data Dashboard</h4>
+                    <p>AI analytics</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Live Simulation Dashboard -->
+        <section id="dashboard" class="dashboard-section">
+            <div class="section-header">
+                <h2>Live Detection <span class="cyan-text">Simulation</span></h2>
+                <p>Adjust turbidity levels to see real-time signal attenuation based on the <span class="equation">I =
+                        I₀ * e<sup>-αcL</sup></span> model.</p>
+            </div>
+
+            <div class="dashboard-grid glass-panel">
+                <div class="controls-panel">
+                    <h3>Simulation Controls</h3>
+                    <div class="slider-group">
+                        <label for="turbiditySlider">Turbidity Level: <span id="turbidityVal"
+                                class="cyan-text">20</span> NTU</label>
+                        <input type="range" id="turbiditySlider" min="0" max="100" value="20" class="custom-slider">
+                    </div>
+
+                    <div class="data-cards">
+                        <div class="data-card">
+                            <i class="fa-solid fa-arrow-trend-down"></i>
+                            <div class="data-info">
+                                <span>Signal Loss</span>
+                                <strong id="signalLossVal">18%</strong>
+                            </div>
+                        </div>
+                        <div class="data-card">
+                            <i class="fa-solid fa-bullseye"></i>
+                            <div class="data-info">
+                                <span>Sensitivity</span>
+                                <strong>High</strong>
+                            </div>
+                        </div>
+                        <div class="data-card">
+                            <i class="fa-solid fa-microscope"></i>
+                            <div class="data-info">
+                                <span>NTU Resolution</span>
+                                <strong>0.1 NTU</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="chart-panel">
+                    <h3>Relative Light Intensity</h3>
+                    <div class="chart-container">
+                        <canvas id="simulationChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scientific Graph Output Section -->
+        <section id="graph-output" class="graph-section">
+            <div class="section-header">
+                <h2>Analytical <span class="cyan-text">Data Models</span></h2>
+                <p>Scientific Matplotlib-style representation of Turbidity vs Light Intensity.</p>
+            </div>
+            <div class="scientific-graph-container glass-panel">
+                <h3 class="sci-title">Turbidity vs Light Intensity</h3>
+                <div class="sci-chart-wrapper">
+                    <canvas id="scientificChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Smart Sensor Network -->
+        <section id="network" class="network-section">
+            <div class="section-header">
+                <h2>Smart Water <span class="cyan-text">Grid Infrastructure</span></h2>
+                <p>City-wide deployment of IoT LoRa-enabled sensor nodes.</p>
+            </div>
+
+            <div class="map-layout glass-panel">
+                <div class="map-visual">
+                    <div class="sensor-dot s1" data-status="safe">
+                        <div class="pulse"></div>
+                    </div>
+                    <div class="sensor-dot s2" data-status="warning">
+                        <div class="pulse"></div>
+                    </div>
+                    <div class="sensor-dot s3" data-status="danger">
+                        <div class="pulse"></div>
+                    </div>
+                    <div class="map-lines">
+                        <svg width="100%" height="100%">
+                            <!-- Interconnecting pipelines -->
+                            <path d="M 25% 40% Q 40% 60% 75% 30%" stroke="rgba(255,255,255,0.1)" stroke-width="2"
+                                fill="none" class="flow-path" />
+                            <path d="M 50% 75% Q 60% 50% 75% 30%" stroke="rgba(255,255,255,0.1)" stroke-width="2"
+                                fill="none" class="flow-path" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="sensor-list">
+                    <h3>Live Status feed</h3>
+                    <div class="sensor-card safe">
+                        <div class="status-indicator"></div>
+                        <div class="sensor-details">
+                            <h4>Sensor 01 (Reservoir)</h4>
+                            <p>Status: <span class="badge-safe">Safe</span> (2.4 NTU)</p>
+                        </div>
+                    </div>
+                    <div class="sensor-card warning">
+                        <div class="status-indicator"></div>
+                        <div class="sensor-details">
+                            <h4>Sensor 02 (Filtration)</h4>
+                            <p>Status: <span class="badge-warning">Warning</span> (35.2 NTU)</p>
+                        </div>
+                    </div>
+                    <div class="sensor-card danger">
+                        <div class="status-indicator"></div>
+                        <div class="sensor-details">
+                            <h4>Sensor 03 (Discharge)</h4>
+                            <p>Status: <span class="badge-danger">High Turbidity</span> (86.1 NTU)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Case Studies -->
+        <section id="cases" class="cases-section">
+            <div class="section-header">
+                <h2>Deployment <span class="cyan-text">Scenarios</span></h2>
+                <p>Versatile applications across environmental and industrial domains.</p>
+            </div>
+
+            <div class="grid-3">
+                <div class="case-card glass-panel">
+                    <div class="case-icon"><i class="fa-solid fa-city"></i></div>
+                    <h3>Smart City Monitoring</h3>
+                    <p>Integration with municipal water pipelines to ensure safe drinking water distribution using
+                        optical edge computing.</p>
+                </div>
+                <div class="case-card glass-panel">
+                    <div class="case-icon"><i class="fa-solid fa-industry"></i></div>
+                    <h3>Industrial Wastewater</h3>
+                    <p>Real-time effluent tracking for factories to comply with environmental pollution standards
+                        safely.</p>
+                </div>
+                <div class="case-card glass-panel">
+                    <div class="case-icon"><i class="fa-solid fa-water"></i></div>
+                    <h3>River Quality Tracking</h3>
+                    <p>Remote continuous monitoring of natural water bodies using low-power IoT arrays and floating
+                        nodes.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Future Scope -->
+        <section id="future" class="future-section">
+            <div class="section-header">
+                <h2>Future <span class="cyan-text">Scope</span></h2>
+                <p>Next-generation enhancements to the sensing platform.</p>
+            </div>
+
+            <div class="features-flex">
+                <div class="feature-tag glass-panel">
+                    <i class="fa-solid fa-brain"></i> AI Pollution Prediction
+                </div>
+                <div class="feature-tag glass-panel">
+                    <i class="fa-solid fa-satellite-dish"></i> IoT LoRa Sensors
+                </div>
+                <div class="feature-tag glass-panel">
+                    <i class="fa-solid fa-cloud"></i> Cloud Analytics Dashboard
+                </div>
+                <div class="feature-tag glass-panel">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i> Portable Optical Probes
+                </div>
+                <div class="feature-tag glass-panel">
+                    <i class="fa-solid fa-network-wired"></i> Smart Water Grid
+                </div>
+            </div>
+        </section>
+
+        <!-- Co-Founders Section -->
+        <section id="team" class="team-section">
+            <div class="section-header">
+                <h2>The <span class="cyan-text">Co-Founders</span></h2>
+                <p>Driving innovation in optical fibre sensing technology.</p>
+            </div>
+
+            <div class="team-grid">
+                <div class="team-card glass-panel">
+                    <div class="team-avatar">
+                        <i class="fa-solid fa-user-gear"></i>
+                    </div>
+                    <h3>Apoorva Kumar Jha</h3>
+                    <p class="cyan-text">Co-Founder & Lead Engineer</p>
+                    <div class="team-socials">
+                        <a href="https://www.linkedin.com/in/apoorva-kumar-jha12092007" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://github.com/mysterio-Apoorva" target ="_blank"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="team-card glass-panel">
+                    <div class="team-avatar">
+                        <i class="fa-solid fa-microchip"></i>
+                    </div>
+                    <h3>Anikeat Kumar Bhagat</h3>
+                    <p class="cyan-text">Co-Founder & AI Architect</p>
+                    <div class="team-socials">
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="glass-panel">
+        <p>&copy; 2026 AquaSense AI | Optical Fibre Sensing Group. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html># AquaSense-AI
+It is an AI simulation of Water Turbidity using Optical Fibre. 
